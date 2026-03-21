@@ -1,2 +1,3 @@
-# hyper-mobile-app-2nt2
-Automated issue comment bot repository
+# Hyper Mobile App 2Nt2
+
+Automated issue comment bot repository.
